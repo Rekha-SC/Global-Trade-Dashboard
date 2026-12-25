@@ -26,7 +26,7 @@ January to May appear in two years (2024 and 2025), so their monthly totals are 
 
 ## Data
 
-Practice dataset from my course. `Global_Trade_Dashboard.xlsx` contains the raw and cleaned data. Keep the three lookup files in the same folder so its formulas can find them.
+Practice dataset from my course. `Global_Trade_Dashboard.xlsx` contains the raw and cleaned data. Keep the three lookup files in the same folder so its formulas can find them. Open `Performance_Data.xlsx` before recalculating, otherwise the regional totals in `Summary_Tables` show `#VALUE!`.
 
 ## Author
 
